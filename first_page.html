@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Dorm Energy Tracker</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@500&family=Nunito:wght@700&display=swap');
+
+body{
+margin:0;
+background:#eef2f7;
+display:flex;
+align-items:center;
+justify-content:center;
+min-height:100vh;
+font-family:'Nunito',sans-serif;
+}
+
+.container{
+position:relative;
+width:95vw;
+max-width:900px;
+border-radius:16px;
+overflow:hidden;
+}
+
+.container img{
+display:block;
+width:100%;
+height:auto;
+}
+
+/* Center button better for phones */
+.overlay{
+position:absolute;
+
+top:67%;
+left:60%;
+
+transform:translate(-50%,-50%);
+
+display:flex;
+justify-content:center;
+width:100%;
+z-index:10;
+}
+
+button{
+
+font-family:'DM Mono',monospace;
+
+font-size:clamp(12px,3vw,18px);
+
+padding:12px 22px;
+
+border-radius:50px;
+
+border:none;
+
+background:white;
+
+color:#1a6a9a;
+
+box-shadow:0 4px 18px rgba(0,0,0,.2);
+
+white-space:nowrap;
+
+}
+
+/* Tap animation */
+button:active{
+transform:scale(.96);
+}
+
+/* Mobile adjustments */
+@media (max-width:600px){
+
+.container{
+width:100vw;
+border-radius:0;
+}
+
+.overlay{
+top:75%;
+left:85%;
+
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<img src="introPic2.png" alt="Dorm Energy Tracker">
+
+<div class="overlay">
+<button onclick="location.href='map.html'">
+Next →
+</button>
+</div>
+
+</div>
+
+</body>
+</html>
